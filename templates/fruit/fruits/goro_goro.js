@@ -116,7 +116,7 @@
     P.group('_volts'); zig(P, [[440, 540], [480, 500], [470, 560], [520, 520]], 'yellow', 7);
     P.group(null); P.stamp('MAXIM', 500, 430, { size: 140, color: DEEP, rot: -0.04 });
     return P;
-  }, anim: (g, k) => g === 'ark' || g === '_volts' ? { ox: 500, oy: 860, y: Math.sin(k * 2) * 20, rot: Math.sin(k * 1.5) * 0.03, alpha: g === '_volts' ? flick(k, 8) : 1 } : g === '_props' ? { ox: 500, oy: 860, y: Math.sin(k * 2) * 20, sx: 0.3 + 0.7 * Math.abs(Math.sin(k * 14)) } : g === 'clouds' ? { x: -((k * 60) % 300) + 150 } : null, sfx: [{ f: 0.1, kind: 'whoosh' }] });
+  }, anim: (g, k) => g === 'ark' || g === '_volts' ? { ox: 500, oy: 860, y: Math.sin(k * 2) * 20, rot: Math.sin(k * 1.5) * 0.03, alpha: g === '_volts' ? flick(k, 8) : 1 } : g === '_props' ? { ox: 500, oy: 860, y: Math.sin(k * 2) * 20, sx: 0.3 + 0.7 * Math.abs(Math.sin(k * 14)) } : g === 'clouds' ? { x: Math.sin(k * 0.9) * 30 } : null, sfx: [{ f: 0.1, kind: 'whoosh' }] });
 
   // 8 Raigo: a huge ball of thunderclouds swelling
   S.push({ draw: () => {
