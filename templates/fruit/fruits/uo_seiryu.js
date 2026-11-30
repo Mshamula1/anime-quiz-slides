@@ -68,7 +68,7 @@
     const P = pen(203);
     P.group('badge'); const st = starPoly(500, 800, 260, 10, 0.75); P.fill(st, { color: 'gold' }); P.path(st, { w: 6, overshoot: false }); P.fill(ellPoly(500, 800, 170, 170), { color: 'cream' }); P.circle(500, 800, 170, { w: 6 });
     P.text('No. 1', 500, 830, { size: 110, color: DEEP });
-    P.group(null); P.stamp('MYTHICAL ZOAN', 500, 440, { size: 100, color: DEEP, rot: -0.04 }); P.stamp('STRONGEST CREATURE', 500, 1170, { size: 68, color: 'red', rot: 0.03 });
+    P.group(null); P.stamp('MYTHICAL ZOAN', 500, 440, { size: 76, color: DEEP, rot: -0.04 }); P.stamp('STRONGEST CREATURE', 500, 1170, { size: 68, color: 'red', rot: 0.03 });
     return P;
   }, anim: (g, k) => g === 'badge' ? { ox: 500, oy: 800, rot: Math.sin(k * 2) * 0.08, s: 1 + 0.04 * Math.sin(k * 5) } : null, sfx: [{ f: 0.1, kind: 'swell' }] });
 
@@ -97,7 +97,7 @@
     P.group('c2'); flameCloud(P, 520, 860, 130, 45);
     P.group('c3'); flameCloud(P, 790, 720, 130, 45);
     P.group('rock'); const r = lumpPoly(790, 620, 80, 60, 0.12, 5); P.fill(r, { color: 'gray' }); P.path(r, { w: 6, overshoot: false });
-    P.group(null); P.stamp('FLAME CLOUDS', 500, 440, { size: 100, color: 'orange', rot: -0.04 }); P.stamp('FLOAT!', 500, 1160, { size: 100, color: DEEP, rot: 0.03 });
+    P.group(null); P.stamp('FLAME CLOUDS', 500, 440, { size: 80, color: 'orange', rot: -0.04 }); P.stamp('FLOAT!', 500, 1160, { size: 100, color: DEEP, rot: 0.03 });
     return P;
   }, anim: (g, k) => { if (g === 'c1') return { y: Math.sin(k * 3) * 10 }; if (g === 'c2') return { y: Math.sin(k * 3 + 1) * 10 }; if (g === 'c3') return { y: Math.sin(k * 3 + 2) * 10 }; if (g === 'rock') return { y: -40 - Math.sin(k * 2) * 25, ox: 790, oy: 620, rot: Math.sin(k * 1.5) * 0.15 }; return null; }, sfx: [{ f: 0.2, kind: 'swell' }] });
 
