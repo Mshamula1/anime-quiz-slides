@@ -1,0 +1,35 @@
+{
+  "id": "moku_moku",
+  "number": 15,
+  "title": "Moku Moku no Mi",
+  "sources": [
+    "https://wiki.sportskeeda.com/one-piece/moku-moku-no-mi-in-one-piece",
+    "https://onepiece.fandom.com/wiki/Smoker/History"
+  ],
+  "lines": [
+    { "say": "Moh-koo Moh-koo no Mee. The Smoke-Smoke Fruit. A Logia that turns you into living smoke.",
+      "show": "Moku Moku no Mi. The Smoke-Smoke Fruit. A Logia that turns you into living smoke." },
+    { "say": "Its user is the Marine, Smoker. Catching pirates with smoke earned him the name White Hunter.",
+      "show": "Its user is the Marine, Smoker. Catching pirates with smoke earned him the name White Hunter." },
+    { "say": "He can make his smoke thick enough to grab anyone, and hold them tight inside it.",
+      "show": "He can make his smoke thick enough to grab anyone, and hold them tight inside it." },
+    { "say": "Turn the lower body into smoke, and he rockets through the sky.",
+      "show": "Turn the lower body into smoke, and he rockets through the sky." },
+    { "say": "He even powers his motorcycle, the Billower Bike, with smoke.",
+      "show": "He even powers his motorcycle, the Billower Bike, with smoke." },
+    { "say": "In Loguetown, his smoke caught Loofy at the execution platform...",
+      "show": "In Loguetown, his smoke caught Luffy at the execution platform..." },
+    { "say": "until a mysterious man named Dragon stepped in, and let the pirate escape.",
+      "show": "until a mysterious man named Dragon stepped in, and let the pirate escape." },
+    { "say": "In Alabahstah, smoke met fire. Ace's Mera Mera fruit fought him to a draw.",
+      "show": "In Alabasta, smoke met fire. Ace's Mera Mera fruit fought him to a draw." },
+    { "say": "His weapon is a jitte tipped with Seastone, the one material that weakens devil fruit users.",
+      "show": "His weapon is a jitte tipped with Seastone, the one material that weakens devil fruit users." },
+    { "say": "On Punk Hazard, Law swapped his heart with Tashee-ghee's. They woke up in each other's bodies!",
+      "show": "On Punk Hazard, Law swapped his heart with Tashigi's. They woke up in each other's bodies!" },
+    { "say": "The weakness? Haki can still hit him, and Seastone stops the smoke cold.",
+      "show": "The weakness? Haki can still hit him, and Seastone stops the smoke cold." },
+    { "say": "Which devil fruit should I draw next? Comment below!",
+      "show": "Which devil fruit should I draw next? Comment below!" }
+  ]
+}
