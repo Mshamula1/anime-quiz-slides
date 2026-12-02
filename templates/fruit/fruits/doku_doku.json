@@ -1,0 +1,35 @@
+{
+  "id": "doku_doku",
+  "number": 16,
+  "title": "Doku Doku no Mi",
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Doku_Doku_no_Mi",
+    "https://wiki.sportskeeda.com/one-piece/doku-doku-no-mi-in-one-piece"
+  ],
+  "lines": [
+    { "say": "Doh-koo Doh-koo no Mee. The Venom-Venom Fruit. It turns its user into a living poison factory.",
+      "show": "Doku Doku no Mi. The Venom-Venom Fruit. It turns its user into a living poison factory." },
+    { "say": "It belongs to Magellan, the chief warden of Impel Down, the world's most feared prison.",
+      "show": "It belongs to Magellan, the chief warden of Impel Down, the world's most feared prison." },
+    { "say": "As a child, he ate it right after accidentally killing a flower he was watering.",
+      "show": "As a child, he ate it right after accidentally killing a flower he was watering." },
+    { "say": "He makes poison of every kind, liquid or gas, from sneezing gas to poison that melts stone.",
+      "show": "He makes poison of every kind, liquid or gas, from sneezing gas to poison that melts stone." },
+    { "say": "And he's immune to all of it. Even his own.",
+      "show": "And he's immune to all of it. Even his own." },
+    { "say": "His signature move is Hydra: a three-headed dragon of poison that chases down escaping prisoners.",
+      "show": "His signature move is Hydra: a three-headed dragon of poison that chases down escaping prisoners." },
+    { "say": "Doh-koo Goo-moh spreads a poison fog that drains your strength, your eyesight and your hearing.",
+      "show": "Doku Gumo spreads a poison fog that drains your strength, your eyesight and your hearing." },
+    { "say": "When Loofy broke into Impel Down to save his brother, Magellan's poison beat him.",
+      "show": "When Luffy broke into Impel Down to save his brother, Magellan's poison beat him." },
+    { "say": "Loofy barely survived, and came out with a partial resistance to poison.",
+      "show": "Luffy barely survived, and came out with a partial resistance to poison." },
+    { "say": "His forbidden move, Venom Demon, Hell's Judgement, raises a giant crimson poison devil.",
+      "show": "His forbidden move, Venom Demon: Hell's Judgement, raises a giant crimson poison devil." },
+    { "say": "The twist? His body can't digest his own poison. He spends about ten hours a day on the toilet!",
+      "show": "The twist? His body can't digest his own poison. He spends about ten hours a day on the toilet!" },
+    { "say": "Which devil fruit should I draw next? Comment below!",
+      "show": "Which devil fruit should I draw next? Comment below!" }
+  ]
+}
