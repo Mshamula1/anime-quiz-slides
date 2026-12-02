@@ -14,3 +14,5 @@ Bari Bari no Mi (bari_bari) - #12 - 2026-11-30 12:00 ET
 Uo Uo no Mi, Model: Seiryu (uo_seiryu) - #13 - 2026-11-30 20:00 ET
 Mochi Mochi no Mi (mochi_mochi) - #14 - 2026-12-01 12:00 ET
 Moku Moku no Mi (moku_moku) - #15 - 2026-12-01 20:00 ET
+Doku Doku no Mi (doku_doku) - #16 - 2026-12-02 12:00 ET
+Ito Ito no Mi (ito_ito) - #17 - 2026-12-02 20:00 ET
