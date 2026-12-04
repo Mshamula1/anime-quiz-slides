@@ -1,0 +1,36 @@
+{
+  "id": "kage_kage",
+  "number": 21,
+  "title": "Kage Kage no Mi",
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Kage_Kage_no_Mi",
+    "https://www.sportskeeda.com/anime/what-moria-s-devil-fruit-one-piece-explained",
+    "https://onepiece.fandom.com/wiki/Gecko_Moria"
+  ],
+  "lines": [
+    { "say": "Kah-geh Kah-geh no Mee. The Shadow-Shadow Fruit. It lets its user steal your shadow.",
+      "show": "Kage Kage no Mi. The Shadow-Shadow Fruit. It lets its user steal your shadow." },
+    { "say": "It's a Para-mee-shah fruit, eaten by Gecko Moh-ree-ah, a former Warlord of the Sea.",
+      "show": "It's a Paramecia fruit, eaten by Gecko Moria, a former Warlord of the Sea." },
+    { "say": "He pulls a victim's shadow off the ground, and snips it free with giant scissors.",
+      "show": "He pulls a victim's shadow off the ground, and snips it free with giant scissors." },
+    { "say": "Victims sleep for two days. They wake up with no reflection, and sunlight makes them vanish.",
+      "show": "Victims sleep for two days. They wake up with no reflection, and sunlight makes them vanish." },
+    { "say": "Moh-ree-ah puts stolen shadows into corpses, making zombies that act like the shadow's owner.",
+      "show": "Moria puts stolen shadows into corpses, making zombies that act like the shadow's owner." },
+    { "say": "The cure? Feed a zombie salt, and the shadow pops right out and flies home.",
+      "show": "The cure? Feed a zombie salt, and the shadow pops right out and flies home." },
+    { "say": "His own shadow, Doppelman, fights on its own, and can burst into a swarm of bats.",
+      "show": "His own shadow, Doppelman, fights on its own, and can burst into a swarm of bats." },
+    { "say": "On the haunted ship Thriller Bark, Moh-ree-ah swallowed about a thousand shadows and became a giant.",
+      "show": "On the haunted ship Thriller Bark, Moria swallowed about a thousand shadows and became a giant." },
+    { "say": "Loofy answered by taking in one hundred shadows himself, becoming Nightmare Loofy for ten minutes.",
+      "show": "Luffy answered by taking in one hundred shadows himself, becoming Nightmare Luffy for ten minutes." },
+    { "say": "One final blow knocked the stolen shadows out of Moh-ree-ah, and they flew back to their owners.",
+      "show": "One final blow knocked the stolen shadows out of Moria, and they flew back to their owners." },
+    { "say": "Fun fact: it's the only fruit whose user is called a Ruler of Shadows, and it creates a whole race of zombies.",
+      "show": "Fun fact: it's the only fruit whose user is called a Ruler of Shadows, and it creates a whole race of zombies." },
+    { "say": "Which devil fruit should I draw next? Comment below!",
+      "show": "Which devil fruit should I draw next? Comment below!" }
+  ]
+}

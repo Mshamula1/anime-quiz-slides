@@ -1,0 +1,36 @@
+{
+  "id": "pika_pika",
+  "number": 20,
+  "title": "Pika Pika no Mi",
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Pika_Pika_no_Mi",
+    "https://www.sportskeeda.com/anime/one-piece-the-pika-pika-mi-explained",
+    "https://onepiece.fandom.com/wiki/Galdino"
+  ],
+  "lines": [
+    { "say": "Pee-kah Pee-kah no Mee. The Glint-Glint Fruit. It turns its user into living light.",
+      "show": "Pika Pika no Mi. The Glint-Glint Fruit. It turns its user into living light." },
+    { "say": "It's a Lohjeeah fruit, eaten by Bor-sah-lee-no, the Navy Admiral called Kee-zah-roo.",
+      "show": "It's a Logia fruit, eaten by Borsalino, the Navy Admiral called Kizaru." },
+    { "say": "Pee-kah pee-kah is Japanese for glimmering, shining light. Its user becomes a Light Human.",
+      "show": "Pikapika is Japanese for glimmering, shining light. Its user becomes a Light Human." },
+    { "say": "He moves at the speed of light, and can teleport by reflecting himself anywhere he wants.",
+      "show": "He moves at the speed of light, and can teleport by reflecting himself anywhere he wants." },
+    { "say": "His kicks land at light speed, and laser beams fire from his fingers and feet.",
+      "show": "His kicks land at light speed, and laser beams fire from his fingers and feet." },
+    { "say": "His attacks are named after Japan's Three Sacred Treasures: a mirror, a jewel, and a sword.",
+      "show": "His attacks are named after Japan's Three Sacred Treasures: a mirror, a jewel, and a sword." },
+    { "say": "Yah-tah no Kah-gah-mee makes mirrors of light to travel through. Yah-sah-kah-nee no Mah-gah-tah-mah rains down bullets of light.",
+      "show": "Yata no Kagami makes mirrors of light to travel through. Yasakani no Magatama rains down bullets of light." },
+    { "say": "And Ah-mah no Moo-rah-koo-moh is a sword made of pure light.",
+      "show": "And Ama no Murakumo is a sword made of pure light." },
+    { "say": "On Sah-bah-oh-dee, he hunted rookie pirates. Even Gear Second Loofy was too slow.",
+      "show": "On Sabaody, he hunted rookie pirates. Even Gear Second Luffy was too slow." },
+    { "say": "But the old pirate Ray-lee stopped him, cutting straight through his beam of light with a sword.",
+      "show": "But the old pirate Rayleigh stopped him, cutting straight through his beam of light with a sword." },
+    { "say": "Twist: Doctor Vega-punk studied this fruit, and built its lasers into Koo-mah's cyborg clones.",
+      "show": "Twist: Doctor Vegapunk studied this fruit, and built its lasers into Kuma's cyborg clones." },
+    { "say": "Which devil fruit should I draw next? Comment below!",
+      "show": "Which devil fruit should I draw next? Comment below!" }
+  ]
+}
