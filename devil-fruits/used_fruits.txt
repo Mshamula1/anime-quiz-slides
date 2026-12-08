@@ -26,3 +26,5 @@ Soru Soru no Mi (soru_soru) - #24 - 2026-12-06 12:00 ET
 Toki Toki no Mi (toki_toki) - #25 - 2026-12-06 20:00 ET
 Hobi Hobi no Mi (hobi_hobi) - #26 - 2026-12-07 12:00 ET
 Mane Mane no Mi (mane_mane) - #27 - 2026-12-07 20:00 ET
+Zushi Zushi no Mi (zushi_zushi) - #28 - 2026-12-08 12:00 ET
+Gasu Gasu no Mi (gasu_gasu) - #29 - 2026-12-08 20:00 ET
