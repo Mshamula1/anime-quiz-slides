@@ -1,0 +1,35 @@
+{
+  "id": "hito_hito",
+  "number": 31,
+  "title": "Hito Hito no Mi",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tony_Tony_Chopper",
+    "https://www.vcgamers.com/news/en/explanation-of-hito-hito-no-mi-the-devil-fruit-that-chopper-ate/"
+  ],
+  "lines": [
+    {"say": "Heetoh Heetoh no Mee. The Human-Human Fruit. So what happens when an animal eats it?",
+     "show": "Hito Hito no Mi. The Human-Human Fruit. So what happens when an animal eats it?"},
+    {"say": "It's a Zoh-an fruit, and it was eaten by a little reindeer named Chopper.",
+     "show": "It's a Zoan fruit, and it was eaten by a little reindeer named Chopper."},
+    {"say": "His herd already shunned him for his blue nose. After he ate the fruit, they drove him away.",
+     "show": "His herd already shunned him for his blue nose. After he ate the fruit, they drove him away."},
+    {"say": "A kind doctor named Hee-ree-look took him in like a son, and showed him medicine.",
+     "show": "A kind doctor named Hiriluk took him in like a son, and showed him medicine."},
+    {"say": "After Hee-ree-look died of an illness, Doctor Koo-reh-hah trained him to become a real doctor.",
+     "show": "After Hiriluk died of an illness, Doctor Kureha trained him to become a real doctor."},
+    {"say": "The fruit gave him human speech and smarts, plus three forms: reindeer, a little hybrid, and a big muscular human.",
+     "show": "The fruit gave him human speech and smarts, plus three forms: reindeer, a little hybrid, and a big muscular human."},
+    {"say": "Then he invented his own medicine, the Rumble Ball. One pill unlocks extra forms for three minutes.",
+     "show": "Then he invented his own medicine, the Rumble Ball. One pill unlocks extra forms for three minutes."},
+    {"say": "But take three within six hours, and he becomes Monster Point, a giant he can't control.",
+     "show": "But take three within six hours, and he becomes Monster Point, a giant he can't control."},
+    {"say": "After two years of training, he can use six forms without a single pill.",
+     "show": "After two years of training, he can use six forms without a single pill."},
+    {"say": "Fun fact: his first bounty was just fifty berries. And he hates being called the crew's pet.",
+     "show": "Fun fact: his first bounty was just 50 berries. And he hates being called the crew's pet."},
+    {"say": "A shunned reindeer who became a pirate doctor. Not bad for one bite.",
+     "show": "A shunned reindeer who became a pirate doctor. Not bad for one bite."},
+    {"say": "Which devil fruit should I draw next? Comment below!",
+     "show": "Which devil fruit should I draw next? Comment below!"}
+  ]
+}
