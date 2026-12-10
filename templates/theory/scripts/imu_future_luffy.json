@@ -1,0 +1,31 @@
+{
+  "id": "imu_future_luffy",
+  "number": 1,
+  "title": "Is Imu Luffy From the Future? 🤯 #onepiece #shorts",
+  "checked_chapter": 1201,
+  "sources": [
+    "https://www.looper.com/1410305/imu-one-piece-most-powerful-character-biggest-mystery-explained",
+    "https://beebom.com/imu-one-piece-explained",
+    "https://www.slashfilm.com/2141363/one-piece-chapter-1179-manga-imu-face-powers-reveal",
+    "https://wiki.sportskeeda.com/one-piece/toki-toki-no-mi-in-one-piece",
+    "https://gamerant.com/one-piece-chapter-1201-review-shuri-betrays-imu/"
+  ],
+  "lines": [
+    {"show": "Is Imu Luffy from the future?",
+     "card": {"type": "title", "lines": ["IMU =", "FUTURE LUFFY?"], "emoji": "🤯"}},
+    {"show": "The theory! Luffy watches the world he tried to save fall apart... and becomes the very villain he's fighting.",
+     "card": {"type": "theory", "figures": ["NOW", "FUTURE"], "on": "becomes"}},
+    {"show": "Exhibit one! In his secret room under Mary Geoise, Imu keeps a giant straw hat. And he's slashed Luffy's wanted poster.",
+     "card": {"type": "evidence", "n": 1, "items": [{"emoji": "🎩", "label": "GIANT HAT", "on": "giant"}, {"emoji": "📜", "label": "SLASHED", "on": "slashed", "slash": true}]}},
+    {"show": "Exhibit two! When Imu finally showed up in Elbaf, everything around him started smiling and singing... just like Gear Five's Drums of Liberation. Except it's not joy! It's agony!",
+     "card": {"type": "evidence", "n": 2, "vs": true, "items": [{"emoji": "🥁", "label": "JOY", "big": true, "color": "#2bb34a"}, {"emoji": "😬", "label": "AGONY", "big": true, "color": "#e8473c", "on": "except", "shake": true}]}},
+    {"show": "Exhibit three! Time travel is real in One Piece. Toki's devil fruit sent her roughly 800 years into the future.",
+     "say": "Exhibit three! Time travel is real in One Piece. Toh-kee's devil fruit sent her roughly eight hundred years into the future.",
+     "card": {"type": "evidence", "n": 3, "items": [{"emoji": "⏳", "spin": true}, {"count": 800, "suffix": " YEARS", "sub": "➜ FUTURE", "on": "800"}]}},
+    {"show": "But here's the problem! Toki's fruit only goes forward. Nobody can travel back. And Imu's real face has horns, like the ancient Lunarians... not exactly Luffy's vibe.",
+     "card": {"type": "but", "bullets": [{"text": "⏩ ONLY FORWARD", "on": "forward"}, {"text": "😈 HORNS", "on": "horns"}]}},
+    {"show": "So... real or reach? Comment below!",
+     "say": "So... Real, or reach?! Comment below!",
+     "card": {"type": "verdict", "percent": 8}}
+  ]
+}
