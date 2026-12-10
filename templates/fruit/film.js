@@ -24,7 +24,7 @@
   function header(ctx, t) {
     const a = clamp(t / 0.4);
     ctx.save(); ctx.globalAlpha = a; ctx.font = '700 46px "Caveat", sans-serif'; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
-    ctx.fillStyle = '#d2453a'; ctx.fillText(`DEVIL FRUIT FILES  #${D.number || 1}`, 70, 268);
+    ctx.fillStyle = '#d2453a'; ctx.fillText(D.header || `DEVIL FRUIT FILES  #${D.number || 1}`, 70, 268);
     ctx.strokeStyle = 'rgba(210,69,58,0.7)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(70, 292); ctx.lineTo(440, 288); ctx.stroke();
     ctx.restore();
   }

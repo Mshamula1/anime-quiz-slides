@@ -43,6 +43,7 @@ for i, L in enumerate(F['lines']):
                   'env': [round(float(e), 2) for e in env]})
 
 data = {'id': F['id'], 'number': F.get('number', 1), 'title': F['title'], 'lines': lines}
+if F.get('header'): data['header'] = F['header']
 json.dump(data, open(os.path.join(proj, 'data.json'), 'w'), indent=1, ensure_ascii=False)
 open(os.path.join(proj, 'data.js'), 'w').write('globalThis.DATA = ' + json.dumps(data, ensure_ascii=False) + ';\n')
 print('prep ok:', [l['dur'] for l in lines])

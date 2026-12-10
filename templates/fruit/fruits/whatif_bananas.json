@@ -1,0 +1,35 @@
+{
+  "id": "whatif_bananas",
+  "number": 1,
+  "header": "WHAT IF...?  #1",
+  "title": "Can Luffy Stop 1 Million Falling Bananas?",
+  "sources": [
+    "https://onepiece.fandom.com/wiki/Gomu-Gomu_no_Mi",
+    "https://looper.com/1337236/what-luffy-gear-5-powers-abilities-one-piece",
+    "https://en.wikipedia.org/wiki/Terminal_velocity"
+  ],
+  "lines": [
+    {"say": "Could Luffy protect a whole village from one million falling bananas? Let's do the math.",
+     "show": "Could Luffy protect a whole village from 1,000,000 falling bananas? Let's do the math."},
+    {"say": "One banana weighs about a hundred and twenty grams. A million of them? A hundred and twenty tonnes. That's almost a blue whale of fruit.",
+     "show": "One banana weighs about 120 grams. A million of them? 120 tonnes. That's almost a blue whale of fruit."},
+    {"say": "Dropped from the clouds, each banana tops out around fifty kilometers an hour. That hits like a brick dropped on your toe.",
+     "show": "Dropped from the clouds, each banana tops out around 50 km/h. That hits like a brick dropped on your toe."},
+    {"say": "Plan A: punch them all. Even at a hundred punches a second, that's almost three hours of nonstop punching.",
+     "show": "Plan A: punch them all. Even at 100 punches a second, that's almost 3 hours of nonstop punching."},
+    {"say": "Plan B: he's made of rubber, so bananas just bounce off him. Great for Luffy. Terrible for the houses next to him.",
+     "show": "Plan B: he's made of rubber, so bananas just bounce off him. Great for Luffy. Terrible for the houses next to him."},
+    {"say": "Plan C: puff up like a giant balloon over the town square. That covers one street. The village has twenty.",
+     "show": "Plan C: puff up like a giant balloon over the town square. That covers one street. The village has twenty."},
+    {"say": "Plan D: stretch his arms between two rooftops into a giant rubber net. It works, until the net sags right onto the bakery.",
+     "show": "Plan D: stretch his arms between two rooftops into a giant rubber net. It works, until the net sags right onto the bakery."},
+    {"say": "Then Gear Five kicks in. Now the world around him can turn rubbery too.",
+     "show": "Then Gear 5 kicks in. Now the world around him can turn rubbery too."},
+    {"say": "So he turns every rooftop into a bounce house. A million bananas hit, and boing! Straight back into the sky.",
+     "show": "So he turns every rooftop into a bounce house. A million bananas hit, and BOING! Straight back into the sky."},
+    {"say": "Verdict: Luffy saves the village. The real danger? He tries to eat them on the way down.",
+     "show": "Verdict: Luffy saves the village. The real danger? He tries to eat them on the way down."},
+    {"say": "What should Luffy survive next? Comment below!",
+     "show": "What should Luffy survive next? Comment below!"}
+  ]
+}
