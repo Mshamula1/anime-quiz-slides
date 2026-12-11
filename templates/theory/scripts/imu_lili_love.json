@@ -1,0 +1,120 @@
+{
+ "id": "imu_lili_love",
+ "number": 2,
+ "title": "Was Imu Secretly in Love With Lili? 💘 #onepiece #shorts",
+ "checked_chapter": 1201,
+ "sources": [
+  "https://onepiece.fandom.com/wiki/Imu",
+  "https://www.dexerto.com/anime/one-piece-chapter-1201-release-date-major-spoilers-3433353/",
+  "https://comic-watch.com/comic-book-reviews/one-piece-chapter-1200-lilys-letter",
+  "https://opfanpage.com/what-extinguishing-a-light-actually-means",
+  "https://thelibraryofohara.com/2023/06/04/chapter-secrets-chapter-1085-in-depth-analysis"
+ ],
+ "lines": [
+  {
+   "show": "Was Imu secretly in love with Queen Lili?",
+   "card": {
+    "type": "title",
+    "lines": [
+     "IMU ❤️",
+     "LILI?"
+    ],
+    "emoji": "💘"
+   }
+  },
+  {
+   "show": "The theory! Imu's obsession with the Nefertari family isn't just politics. It's personal... maybe even heartbreak.",
+   "card": {
+    "type": "theory",
+    "lines": [
+     "NOT POLITICS...",
+     "HEARTBREAK?"
+    ],
+    "emoji": "💔"
+   }
+  },
+  {
+   "show": "Exhibit one! In chapter 1200, Lili's letter reveals that she, Imu and Joy Boy were friends before the Great War.",
+   "say": "Exhibit one! In chapter twelve hundred, Lily's letter reveals that she, Eemoo and Joy Boy were friends before the Great War.",
+   "card": {
+    "type": "evidence",
+    "n": 1,
+    "items": [
+     {
+      "emoji": "📜",
+      "label": "LILI'S LETTER",
+      "on": "letter"
+     },
+     {
+      "emoji": "🤝",
+      "label": "FRIENDS",
+      "on": "friends"
+     }
+    ]
+   }
+  },
+  {
+   "show": "Exhibit two! Imu keeps a portrait of Lili in a private room... and just stares at it.",
+   "card": {
+    "type": "evidence",
+    "n": 2,
+    "items": [
+     {
+      "emoji": "🖼️",
+      "label": "PORTRAIT",
+      "on": "portrait"
+     },
+     {
+      "emoji": "🔒",
+      "label": "PRIVATE ROOM",
+      "on": "private"
+     }
+    ]
+   }
+  },
+  {
+   "show": "Exhibit three! Imu destroyed the photos of Luffy, Blackbeard and Shirahoshi. But kept Vivi's... a descendant of Lili.",
+   "card": {
+    "type": "evidence",
+    "n": 3,
+    "items": [
+     {
+      "emoji": "📸",
+      "label": "3 DESTROYED",
+      "on": "destroyed",
+      "slash": true
+     },
+     {
+      "emoji": "👑",
+      "label": "KEPT VIVI",
+      "on": "kept"
+     }
+    ]
+   }
+  },
+  {
+   "show": "But here's the problem! Imu cursed Lili for scattering the Poneglyphs. And Lili left after a falling-out. That sounds like betrayal, not romance.",
+   "card": {
+    "type": "but",
+    "bullets": [
+     {
+      "text": "😡 CURSED LILI",
+      "on": "cursed"
+     },
+     {
+      "text": "🚪 SHE LEFT",
+      "on": "left"
+     }
+    ]
+   }
+  },
+  {
+   "show": "So... real or reach? Comment below!",
+   "say": "So... Real, or reach?! Comment below!",
+   "card": {
+    "type": "verdict",
+    "percent": 35
+   }
+  }
+ ]
+}

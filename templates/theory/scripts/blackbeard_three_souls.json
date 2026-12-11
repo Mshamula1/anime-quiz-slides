@@ -1,0 +1,116 @@
+{
+ "id": "blackbeard_three_souls",
+ "number": 3,
+ "title": "Does Blackbeard Secretly Have Three Souls? 💀 #onepiece #shorts",
+ "checked_chapter": 1201,
+ "sources": [
+  "https://onepiece.fandom.com/wiki/Marshall_D._Teach",
+  "https://tvtropes.org/pmwiki/pmwiki.php/Characters/OnePieceBlackbeard",
+  "https://beebom.com/one-piece-blackbeard-body-explained",
+  "https://fictionhorizon.com/one-piece-what-is-the-meaning-of-blackbeards-flag/",
+  "https://www.soapcentral.com/anime/one-piece-may-have-just-confirmed-most-infamous-blackbeard-theory"
+ ],
+ "lines": [
+  {
+   "show": "Does Blackbeard secretly have three souls?",
+   "card": {
+    "type": "title",
+    "lines": [
+     "BLACKBEARD =",
+     "3 SOULS?"
+    ],
+    "emoji": "💀"
+   }
+  },
+  {
+   "show": "The theory! Three souls share one body. That's how he holds two devil fruits... and a third could be next.",
+   "card": {
+    "type": "theory",
+    "lines": [
+     "3 SOULS ➜ 3 FRUITS?"
+    ],
+    "emoji": "👻"
+   }
+  },
+  {
+   "show": "Exhibit one! Marco said Teach's body is abnormal. That's how he took a second devil fruit.",
+   "card": {
+    "type": "evidence",
+    "n": 1,
+    "items": [
+     {
+      "emoji": "🧬",
+      "label": "ABNORMAL",
+      "on": "abnormal."
+     },
+     {
+      "count": 2,
+      "suffix": " FRUITS",
+      "sub": "ONE BODY",
+      "on": "second"
+     }
+    ]
+   }
+  },
+  {
+   "show": "Exhibit two! Buggy told Shanks that Teach never sleeps. Not ever!",
+   "card": {
+    "type": "evidence",
+    "n": 2,
+    "items": [
+     {
+      "emoji": "😴",
+      "label": "NEVER SLEEPS",
+      "on": "Shanks",
+      "slash": true,
+      "big": true
+     }
+    ]
+   }
+  },
+  {
+   "show": "Exhibit three! His crew's Jolly Roger has not one, but three skulls.",
+   "say": "Exhibit three! His crew's Jolly Roger has not one, but three skulls.",
+   "card": {
+    "type": "evidence",
+    "n": 3,
+    "items": [
+     {
+      "emoji": "🏴‍☠️",
+      "spin": false
+     },
+     {
+      "count": 3,
+      "suffix": " SKULLS",
+      "sub": "ONE FLAG",
+      "on": "three"
+     }
+    ]
+   }
+  },
+  {
+   "show": "But here's the problem! Saturn said Teach comes from a special lineage. And his father is the legendary Rocks. So it might just be his blood!",
+   "card": {
+    "type": "but",
+    "bullets": [
+     {
+      "text": "🩸 SPECIAL LINEAGE",
+      "on": "lineage."
+     },
+     {
+      "text": "👑 SON OF ROCKS",
+      "on": "Rocks."
+     }
+    ]
+   }
+  },
+  {
+   "show": "So... real or reach? Comment below!",
+   "say": "So... Real, or reach?! Comment below!",
+   "card": {
+    "type": "verdict",
+    "percent": 30
+   }
+  }
+ ]
+}
