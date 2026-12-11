@@ -1,6 +1,6 @@
 const { chromium } = require('playwright'); const { spawn } = require('child_process'); const fs = require('fs');
 (async () => {
-  const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
+  const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }); const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
   p.on('pageerror', (e) => console.log('ERR', e.message));
   await p.goto('file://' + __dirname + '/index.html'); await p.waitForFunction('window.ready'); await p.evaluate(() => document.fonts.load('80px Bungee')); await p.evaluate(() => document.fonts.load('80px "Noto Color Emoji"'));
   const grab = (f) => p.evaluate((f) => { drawFrame(f); return document.getElementById('c').toDataURL('image/jpeg', 0.92).split(',')[1]; }, f);

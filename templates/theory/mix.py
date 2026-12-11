@@ -14,8 +14,16 @@ def pluck(f,d=0.35):
     return x*np.exp(-t*9)*np.minimum(1,t*400)
 # bounce = next note of a looping melody (the satisfying "musical ball" sound)
 mel=[72,76,79,84,79,76,74,77,81,86,81,77,72,76,79,83,86,83,79,76]
+import os
+DRONE=os.environ.get('BG')=='drone'
+if DRONE:
+    # FPV motor whine that follows the drone's speed (same profile as drone.js), quiet under the voice
+    tt=np.arange(N)/SR; v=48+16*np.sin(tt*0.55)+8*np.sin(tt*1.7+1); f0=140+5.5*(v-30)+np.sin(tt*31)*3
+    ph=2*np.pi*np.cumsum(f0)/SR; w=np.sin(ph)+0.5*np.sin(2*ph)+0.3*np.sin(3.01*ph)+0.2*np.sin(4*ph)
+    w=w*(0.75+0.25*np.sin(tt*2*np.pi*9))+rng.uniform(-1,1,N)*0.25
+    w=np.convolve(w,np.ones(5)/5,'same'); fx+=w*0.045
 k=0
-for e in S['events']:
+for e in ([] if DRONE else S['events']):
     if e['kind']=='bounce': add(fx,pluck(nf(mel[k%len(mel)]-12),0.25),e['t'],0.07+0.04*e['v']); k+=1
     elif e['kind']=='break':
         n=int(0.5*SR); t=np.arange(n)/SR; glass=rng.uniform(-1,1,n)*np.exp(-t*14); glass=np.diff(np.concatenate([[0],glass]))

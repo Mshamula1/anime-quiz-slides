@@ -146,9 +146,24 @@
     let i = -1; TL.lines.forEach((l, k) => { if (t >= l.t) i = k; });
     if (i < 0) return; const c = TL.lines[i].card; if (c) card(c, i, t);
   }
+  // FPV drone on-screen display (drone background)
+  function osd(t, tel) {
+    ctx.save(); ctx.font = `38px ${FONT}`; ctx.textBaseline = 'middle'; ctx.fillStyle = '#ffffff'; ctx.shadowColor = 'rgba(0,0,0,0.8)'; ctx.shadowBlur = 8;
+    ctx.textAlign = 'left'; ctx.fillText(`🔋 ${tel.bat}V`, 60, 1690); ctx.fillText(`ALT ${String(tel.alt).padStart(3, ' ')}m`, 60, 1745);
+    ctx.textAlign = 'right'; ctx.fillText(`${tel.kmh} KM/H`, 1020, 1690); const s = Math.floor(t); ctx.fillText(`00:${String(s).padStart(2, '0')}`, 1020, 1745);
+    if (Math.floor(t * 2) % 2 === 0) { ctx.fillStyle = '#ff3b3b'; ctx.beginPath(); ctx.arc(1000, 95, 12, 0, 7); ctx.fill(); }
+    ctx.fillStyle = '#ffffff'; ctx.textAlign = 'right'; ctx.font = `30px ${FONT}`; ctx.fillText('REC', 978, 96);
+    // crosshair + artificial horizon that tilts with the roll
+    ctx.translate(540, 1180); ctx.strokeStyle = 'rgba(255,255,255,0.85)'; ctx.lineWidth = 4;
+    ctx.beginPath(); ctx.moveTo(-30, 0); ctx.lineTo(-10, 0); ctx.moveTo(10, 0); ctx.lineTo(30, 0); ctx.moveTo(0, -10); ctx.lineTo(0, 10); ctx.stroke();
+    ctx.rotate(tel.roll % (Math.PI * 2)); ctx.beginPath(); ctx.moveTo(-170, 0); ctx.lineTo(-70, 0); ctx.moveTo(70, 0); ctx.lineTo(170, 0); ctx.stroke();
+    ctx.restore();
+  }
   window.drawFrame = (f) => {
     const fr = SIM.frames[Math.min(f, SIM.frames.length - 1)], t = fr.t;
-    bg(t); game(fr); cards(t); captions(t);
+    if (window.droneRender) { const tel = window.droneRender(t); ctx.drawImage(document.getElementById('g'), 0, 0); window.TEL = tel; osd(t, tel); }
+    else { bg(t); game(fr); }
+    cards(t); captions(t);
     if (t > TL.dur - 0.5) { ctx.fillStyle = `rgba(0,0,0,${(t - TL.dur + 0.5) / 0.5})`; ctx.fillRect(0, 0, W, H); }
   };
   window.ready = true;

@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
 # THEORY OF THE DAY (YouTube Short, owner-approved 2026-12-10): ball-escaping-rings "brainrot" game background,
 # female voice (af_bella) with names respelled from pronounce.json, highlighted captions, evidence cards from the script.
-# usage: bash templates/theory/make_theory.sh <id> <out.mp4>     reads templates/theory/scripts/<id>.json
+# usage: [BG=drone] bash templates/theory/make_theory.sh <id> <out.mp4>     reads templates/theory/scripts/<id>.json
 # needs: node 22+ with playwright (chromium), ffmpeg, python3 numpy/soundfile/kokoro-onnx, model files in ~/tts.
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"; ID="$1"; mkdir -p "$(dirname "$2")"; OUT="$(cd "$(dirname "$2")" && pwd)/$(basename "$2")"
 P="${KEEP_PROJ:-$(mktemp -d)}/proj"; mkdir -p "$P"
 cp "$HERE"/{sim.js,draw.js,render.js,mix.py,index.html,Bungee-Regular.ttf} "$P/"
+if [ "${BG:-rings}" = "drone" ]; then cp "$HERE"/{three.min.js,drone.js} "$P/"; cp "$HERE/index_drone.html" "$P/index.html"; fi  # BG=drone: FPV drone background (test)
 python3 "$HERE/vo.py" "$HERE/scripts/$ID.json" "$P"
 cd "$P"
 node sim.js
