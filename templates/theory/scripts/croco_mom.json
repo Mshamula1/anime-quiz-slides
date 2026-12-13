@@ -1,0 +1,112 @@
+{
+ "id": "croco_mom",
+ "number": 4,
+ "title": "Is Crocodile Secretly Luffy's Mom? 🤯 #onepiece #shorts",
+ "checked_chapter": 1202,
+ "sources": [
+  "https://www.cbr.com/one-piece-ivankov-crocodile-history-theories-explained/",
+  "https://fictionhorizon.com/is-crocodile-a-girl-is-he-luffys-mom-theory-explained/",
+  "https://www.mcgoo.com.au/how-could-that-be-his-mom-one-piece-podcasters-are-fighting-over-the-crocomom-theory/"
+ ],
+ "lines": [
+  {
+   "show": "Is Crocodile secretly Luffy's mom?",
+   "card": {
+    "type": "title",
+    "lines": [
+     "CROCODILE =",
+     "LUFFY'S MOM?"
+    ],
+    "emoji": "🐊"
+   }
+  },
+  {
+   "show": "The theory! Crocodile was born a woman, and Ivankov's hormone powers turned her into a man. That makes him Luffy's missing mother!",
+   "card": {
+    "type": "theory",
+    "lines": [
+     "CROCODILE ➜ MOM?"
+    ],
+    "emoji": "👶"
+   }
+  },
+  {
+   "show": "Exhibit one! Luffy's mother has never been shown. Not once, in over twelve hundred chapters!",
+   "card": {
+    "type": "evidence",
+    "n": 1,
+    "items": [
+     {
+      "emoji": "❓",
+      "label": "NO MOM",
+      "on": "mother"
+     },
+     {
+      "count": 1200,
+      "suffix": "+",
+      "sub": "CHAPTERS",
+      "on": "Not"
+     }
+    ]
+   }
+  },
+  {
+   "show": "Exhibit two! Ivankov, who can change anyone's gender, knows Crocodile's secret weakness. And the official databook says Crocodile owes him!",
+   "card": {
+    "type": "evidence",
+    "n": 2,
+    "items": [
+     {
+      "emoji": "🤫",
+      "label": "SECRET WEAKNESS",
+      "on": "weakness."
+     },
+     {
+      "emoji": "📖",
+      "label": "OWES IVANKOV",
+      "on": "owes"
+     }
+    ]
+   }
+  },
+  {
+   "show": "Exhibit three! At Marineford, the man who tried to kill Luffy suddenly saved him from Mihawk's sword!",
+   "card": {
+    "type": "evidence",
+    "n": 3,
+    "items": [
+     {
+      "emoji": "🛡️",
+      "label": "SAVED LUFFY",
+      "on": "saved",
+      "big": true
+     }
+    ]
+   }
+  },
+  {
+   "show": "But here's the problem! Crocodile tried to kill Luffy twice in Alabasta. And that secret could be anything!",
+   "card": {
+    "type": "but",
+    "bullets": [
+     {
+      "text": "🗡️ TRIED TO KILL HIM",
+      "on": "Alabasta."
+     },
+     {
+      "text": "🤷 SECRET = ANYTHING",
+      "on": "anything!"
+     }
+    ]
+   }
+  },
+  {
+   "show": "So... real or reach? Comment below!",
+   "say": "So... Real, or reach?! Comment below!",
+   "card": {
+    "type": "verdict",
+    "percent": 12
+   }
+  }
+ ]
+}
