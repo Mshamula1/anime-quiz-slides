@@ -1,0 +1,118 @@
+{
+ "id": "kuzan_spy",
+ "number": 5,
+ "title": "Is Kuzan Secretly Spying on Blackbeard? 🤯 #onepiece #shorts",
+ "checked_chapter": 1203,
+ "sources": [
+  "https://www.cbr.com/one-piece-chapter-1066-why-aokiji-saved-saul/",
+  "https://sportskeeda.com/anime/one-piece-chapter-1133-raw-scans-saul-reappears-nearly-20-years-elbaph-s-beauty-display",
+  "https://dexerto.com/anime/is-garp-alive-in-one-piece-what-happened-to-him-in-hachinosu-2895952",
+  "https://beebom.com/one-piece-chapter-1126-confirms-garps-current-status/amp/",
+  "https://www.spieltimes.io/?p=116343"
+ ],
+ "lines": [
+  {
+   "show": "Is Kuzan secretly spying on Blackbeard?",
+   "card": {
+    "type": "title",
+    "lines": [
+     "KUZAN =",
+     "SECRET SPY?"
+    ],
+    "emoji": "🥶"
+   }
+  },
+  {
+   "show": "The theory! Kuzan only joined Blackbeard's crew to take it down from the inside!",
+   "card": {
+    "type": "theory",
+    "lines": [
+     "UNDERCOVER ➜ BLACKBEARD"
+    ],
+    "emoji": "🕵️"
+   }
+  },
+  {
+   "show": "Exhibit one! During the Buster Call on Ohara, Kuzan secretly let young Robin escape!",
+   "card": {
+    "type": "evidence",
+    "n": 1,
+    "items": [
+     {
+      "emoji": "🔥",
+      "label": "BUSTER CALL",
+      "on": "Buster"
+     },
+     {
+      "emoji": "🚣",
+      "label": "ROBIN ESCAPED",
+      "on": "young"
+     }
+    ]
+   }
+  },
+  {
+   "show": "Exhibit two! He froze the giant Saul solid. Years later, Saul turned up alive in Elbaf!",
+   "card": {
+    "type": "evidence",
+    "n": 2,
+    "items": [
+     {
+      "emoji": "🧊",
+      "label": "FROZEN SOLID",
+      "on": "solid."
+     },
+     {
+      "emoji": "💚",
+      "label": "STILL ALIVE",
+      "on": "turned"
+     }
+    ]
+   }
+  },
+  {
+   "show": "Exhibit three! He froze Garp on Hachinosu too. And Garp survived!",
+   "card": {
+    "type": "evidence",
+    "n": 3,
+    "items": [
+     {
+      "emoji": "🧊",
+      "label": "GARP FROZEN",
+      "on": "Garp"
+     },
+     {
+      "emoji": "❤️",
+      "label": "SURVIVED",
+      "on": "And",
+      "big": true
+     }
+    ]
+   }
+  },
+  {
+   "show": "But here's the problem! Kuzan said he was aiming to kill Garp. Now Garp sits in Blackbeard's chains!",
+   "card": {
+    "type": "but",
+    "bullets": [
+     {
+      "text": "🎯 AIMED TO KILL",
+      "on": "kill"
+     },
+     {
+      "text": "⛓️ GARP IN CHAINS",
+      "on": "sits"
+     }
+    ]
+   }
+  },
+  {
+   "show": "So... real or reach? Comment below!",
+   "say": "So... Real, or reach?! Comment below!",
+   "card": {
+    "type": "verdict",
+    "percent": 35
+   }
+  }
+ ]
+}
