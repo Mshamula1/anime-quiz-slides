@@ -1,0 +1,32 @@
+{
+ "id": "luffy_red_line",
+ "number": 6,
+ "title": "Is Luffy's Secret Dream to Break the Red Line? 🤯 #onepiece #shorts",
+ "checked_chapter": 1201,
+ "sources": [
+  "https://comicbook.com/anime/news/one-piece-manga-1060-luffy-secret-dream-emotional-scene",
+  "https://animecorner.me/one-piece-confirms-all-the-names-who-know-luffys-secret/amp",
+  "https://onepiece.fandom.com/wiki/Blue_Planet",
+  "https://onepiece.fandom.com/wiki/Fish-Man_Island",
+  "https://www.destructoid.com/all-of-vegapunks-revelations-in-his-final-speech-in-one-piece/",
+  "https://comicbook.com/anime/news/one-piece-elbaf-arc-luffy-dream"
+ ],
+ "lines": [
+  {"show": "Is Luffy's secret dream to break the Red Line?",
+   "card": {"type": "title", "lines": ["LUFFY'S DREAM =", "BREAK THE RED LINE?"], "emoji": "🌊"}},
+  {"show": "The theory! Luffy wants to smash the Red Line and join all four seas into one!",
+   "card": {"type": "theory", "lines": ["SMASH ➜ RED LINE"], "emoji": "👊"}},
+  {"show": "Exhibit one! After Wano, Luffy told his crew a secret dream. They were stunned. He said it only works once he's King of the Pirates!",
+   "card": {"type": "evidence", "n": 1, "items": [{"emoji": "🤫", "label": "SECRET DREAM", "on": "secret"}, {"emoji": "👑", "label": "PIRATE KING", "on": "King"}]}},
+  {"show": "Exhibit two! The Red Line splits the four Blues apart. And Sanji dreams of the All Blue, where all four seas meet!",
+   "card": {"type": "evidence", "n": 2, "items": [{"emoji": "🧱", "label": "RED LINE", "on": "splits"}, {"emoji": "🐟", "label": "ALL BLUE", "on": "All"}]}},
+  {"show": "Exhibit three! Fish-Man Island sits 10,000 meters deep, right under the Red Line. Its people were promised the sunlight!",
+   "say": "Exhibit three! Fish-Man Island sits ten thousand meters deep, right under the Red Line. Its people were promised the sunlight!",
+   "card": {"type": "evidence", "n": 3, "items": [{"count": 10000, "suffix": " M", "sub": "UNDER THE RED LINE", "on": "10,000"}, {"emoji": "☀️", "label": "SUNLIGHT", "on": "sunlight!"}]}},
+  {"show": "But here's the problem! The Red Line is the only continent above the sea. And Vegapunk warned the world is already sinking!",
+   "card": {"type": "but", "bullets": [{"text": "🌍 ONLY CONTINENT", "on": "continent"}, {"text": "🌊 WORLD SINKING", "on": "sinking!"}]}},
+  {"show": "So... real or reach? Comment below!",
+   "say": "So... Real, or reach?! Comment below!",
+   "card": {"type": "verdict", "percent": 45}}
+ ]
+}
