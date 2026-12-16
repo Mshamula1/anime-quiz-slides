@@ -1,0 +1,117 @@
+{
+ "id": "dragon_storm",
+ "number": 7,
+ "title": "Does Dragon Secretly Control the Weather? 🤯 #onepiece #shorts",
+ "checked_chapter": 1202,
+ "sources": [
+  "https://www.sportskeeda.com/anime/why-dragon-s-mysterious-powers-may-hold-greatest-key-one-piece-s-future",
+  "https://sportskeeda.com/anime/one-piece-chapter-1099-teases-dragon-s-devil-fruit-powers",
+  "https://www.el-balad.com/17005997",
+  "https://otakukart.com/one-piece-chapter-1202-spoilers-summary-and-pics-live/"
+ ],
+ "lines": [
+  {
+   "show": "Does Dragon secretly control the weather?",
+   "card": {
+    "type": "title",
+    "lines": [
+     "DRAGON =",
+     "STORM POWER?"
+    ],
+    "emoji": "🌪️"
+   }
+  },
+  {
+   "show": "The theory! Luffy's dad ate a Devil Fruit that rules wind and storms!",
+   "card": {
+    "type": "theory",
+    "lines": [
+     "DRAGON ➜ STORM FRUIT"
+    ],
+    "emoji": "⛈️"
+   }
+  },
+  {
+   "show": "Exhibit one! In Loguetown, lightning struck Luffy's execution stand. Then a huge gust blew the Marines away, right when Dragon showed up!",
+   "card": {
+    "type": "evidence",
+    "n": 1,
+    "items": [
+     {
+      "emoji": "⚡",
+      "label": "LIGHTNING",
+      "on": "lightning"
+     },
+     {
+      "emoji": "🌬️",
+      "label": "GIANT GUST",
+      "on": "gust"
+     }
+    ]
+   }
+  },
+  {
+   "show": "Exhibit two! At the Grey Terminal, his wind pushed the fire back. He opened a path for the people trapped inside!",
+   "card": {
+    "type": "evidence",
+    "n": 2,
+    "vs": true,
+    "items": [
+     {
+      "emoji": "🌬️",
+      "label": "WIND",
+      "on": "wind"
+     },
+     {
+      "emoji": "🔥",
+      "label": "FIRE",
+      "on": "fire"
+     }
+    ]
+   }
+  },
+  {
+   "show": "Exhibit three! His ship is called the Wind Granma. And he told Kuma to leave fate to the blow of the wind!",
+   "card": {
+    "type": "evidence",
+    "n": 3,
+    "items": [
+     {
+      "emoji": "⛵",
+      "label": "WIND GRANMA",
+      "on": "Granma."
+     },
+     {
+      "emoji": "💨",
+      "label": "BLOW OF THE WIND",
+      "on": "blow"
+     }
+    ]
+   }
+  },
+  {
+   "show": "But here's the problem! We've never clearly seen Dragon use a power. And his fruit has never been named!",
+   "card": {
+    "type": "but",
+    "bullets": [
+     {
+      "text": "🙈 NEVER SHOWN",
+      "on": "power."
+     },
+     {
+      "text": "❓ NO NAME",
+      "on": "named!"
+     }
+    ]
+   }
+  },
+  {
+   "show": "So... real or reach? Comment below!",
+   "say": "So... Real, or reach?! Comment below!",
+   "card": {
+    "type": "verdict",
+    "percent": 70
+   }
+  }
+ ]
+}
