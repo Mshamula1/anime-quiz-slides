@@ -1,0 +1,118 @@
+{
+ "id": "buggy_one_piece",
+ "number": 8,
+ "title": "Will Buggy Put the World Back in One Piece? 🤯 #onepiece #shorts",
+ "checked_chapter": 1202,
+ "sources": [
+  "https://wiki.sportskeeda.com/one-piece/bara-bara-no-mi-in-one-piece",
+  "https://onepiece.fandom.com/wiki/Ito_Ito_no_Mi",
+  "https://onepiece.fandom.com/wiki/Roger_Pirates",
+  "https://www.destructoid.com/where-are-the-members-of-roger-pirates-in-one-piece-now/",
+  "https://sportskeeda.com/anime/one-piece-chapter-1058-how-buggy-become-yonko"
+ ],
+ "lines": [
+  {
+   "show": "Will Buggy put the world back in one piece?",
+   "card": {
+    "type": "title",
+    "lines": [
+     "BUGGY =",
+     "ONE PIECE KEY?"
+    ],
+    "emoji": "🤡"
+   }
+  },
+  {
+   "show": "The theory! When Buggy awakens his Chop-Chop Fruit, he'll split and rejoin whole islands. The world becomes one piece!",
+   "card": {
+    "type": "theory",
+    "lines": [
+     "CHOP-CHOP ➜ ONE WORLD"
+    ],
+    "emoji": "🧩"
+   }
+  },
+  {
+   "show": "Exhibit one! His fruit splits his body into pieces that float and fight on their own. Swords can't even cut him!",
+   "card": {
+    "type": "evidence",
+    "n": 1,
+    "items": [
+     {
+      "emoji": "✂️",
+      "label": "SPLITS APART",
+      "on": "pieces"
+     },
+     {
+      "emoji": "🗡️",
+      "label": "UNCUTTABLE",
+      "on": "cut",
+      "slash": true
+     }
+    ]
+   }
+  },
+  {
+   "show": "Exhibit two! Awakened fruits change the world around them. Doflamingo turned the ground and buildings into strings!",
+   "card": {
+    "type": "evidence",
+    "n": 2,
+    "items": [
+     {
+      "emoji": "🌍",
+      "label": "AWAKENING",
+      "on": "Awakened"
+     },
+     {
+      "emoji": "🧵",
+      "label": "GROUND ➜ STRINGS",
+      "on": "strings!"
+     }
+    ]
+   }
+  },
+  {
+   "show": "Exhibit three! Buggy sailed on Roger's ship. Now he's an Emperor of the Sea, leading Cross Guild!",
+   "card": {
+    "type": "evidence",
+    "n": 3,
+    "items": [
+     {
+      "emoji": "🏴‍☠️",
+      "label": "ROGER'S CREW",
+      "on": "Roger's"
+     },
+     {
+      "emoji": "👑",
+      "label": "EMPEROR",
+      "on": "Emperor"
+     }
+    ]
+   }
+  },
+  {
+   "show": "But here's the problem! Buggy never reached Laugh Tale. He got a fever and stayed behind. And his fruit has never awakened!",
+   "card": {
+    "type": "but",
+    "bullets": [
+     {
+      "text": "🤒 MISSED LAUGH TALE",
+      "on": "fever"
+     },
+     {
+      "text": "😴 NO AWAKENING",
+      "on": "awakened!"
+     }
+    ]
+   }
+  },
+  {
+   "show": "So... real or reach? Comment below!",
+   "say": "So... Real, or reach?! Comment below!",
+   "card": {
+    "type": "verdict",
+    "percent": 15
+   }
+  }
+ ]
+}
