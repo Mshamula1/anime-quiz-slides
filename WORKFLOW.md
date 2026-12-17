@@ -1,17 +1,19 @@
 # Daily "Guess That Character" TikTok posts
 
 Each daily run makes **two** One Piece "Guess That Character" photo carousels and schedules them in Metricool
-for **11:50 AM** and **7:50 PM America/New_York** (10 minutes early, because TikTok takes ~10 min to process a carousel, so posts appear around 12:00 and 8:00) on TikTok account @theanimecontenthub (Metricool blogId `7999182`). **YouTube is handled separately (owner's request 2026-12-17):** the brand's YouTube channel now gets ONE animated **One Piece Lore** Short a day at 12:00 PM ET, made by its own scheduled task following `lore/LORE_WORKFLOW.md`. The TikTok runs following this file make NO YouTube posts. (Theory of the Day, Devil Fruit Files and the old quiz Shorts are all retired on YouTube.)
+for **9:50 AM** and **5:50 PM America/New_York** (owner change 2026-12-17: posts should appear at **10 AM and 6 PM**, the audience's peak hours; scheduled 10 minutes early because TikTok takes ~10 min to process a carousel) on TikTok account @theanimecontenthub (Metricool blogId `7999182`). **YouTube is handled separately (owner's request 2026-12-17):** the brand's YouTube channel now gets ONE animated **One Piece Lore** Short a day at 12:00 PM ET, made by its own scheduled task following `lore/LORE_WORKFLOW.md`. The TikTok runs following this file make NO YouTube posts. (Theory of the Day, Devil Fruit Files and the old quiz Shorts are all retired on YouTube.)
 
 ## Fixed pieces (never change these)
 **TikTok carousel v2 (owner-approved 2026-11-24):** 8 slides = cover + 6 painted clue slides + the new final slide.
-- **Slide 1, the cover:** `slides/cover.jpg` (the v2 cover: the owner's sunset photo with "— ONE PIECE —", "GUESS THAT / CHARACTER" in white + gold and a "SWIPE →" pill; source `templates/v2/cover.html` over `templates/cover.jpg`). Use this exact file every time; never re-render or redraw it. (The old cover is kept as `slides/cover_v1.jpg`; don't use it.)
+- **Slide 1, the cover: ROTATING, one cover per day (owner request 2026-12-17).** Six covers live in `slides/covers/cover_1.jpg` … `cover_6.jpg` (cover_1 = the original sunset cover; 2-6 = Only Real Fans / Who Is This? / Name Them By Clue 3 / 99% Of Fans Fail This / Bet You Can't Get It, source `templates/covers/make_covers.py`). Both posts on the same day use that day's cover. Pick it with: `N = ((post_date - 2026-12-17).days % 6) + 1` (post_date in America/New_York), so Dec 18 = cover_2, Dec 19 = cover_3 … Dec 22 = cover_6, Dec 23 = cover_1, and the loop repeats forever. Use the files as they are; never redraw them. (`slides/cover.jpg` and `slides/cover_v1.jpg` are old; don't use them directly.)
 - **Slide 8, the ending:** `templates/v2/final.html` (blurred cover photo, gold "?", "WHO DO YOU THINK IT WAS?", "Comment your answer 👇", six clue tiles 🧠🔥😎👍🙂😅, "answer pinned soon 👀"). `templates/v2/build6.py` adds it identically each run.
 - **Layout:** the clue-card CSS in `templates/base.html`; the full-bleed painted art + card shell exactly as in `templates/v2/example_quiz.py` (Bon Clay, the reference for quality).
 
 ## Steps for each run
-1. **Pick 2 characters** from One Piece that are NOT in `used.txt`.
-   - Lean niche and hard: side characters and one-arc characters, not the main crew.
+1. **Pick 2 characters.** Normally pick characters NOT in `used.txt`.
+   - **Duplicate check must catch spelling variants:** compare names case-insensitively, ignoring titles ("Dr.", "Mr.") and punctuation, and treat alternate romanizations as the same person (e.g. Hiriluk = Hiluluk). Hiluluk was accidentally repeated on 2026-12-14; don't let that happen by accident again.
+   - **Planned repeats of fan favorites (owner request 2026-12-17):** about 2-3 times a week (never more than one per day), ONE of the two slots may repeat a very famous, popular character the audience loves, e.g. Bon Clay (the owner says people are obsessed with him), Trafalgar Law, Brook, Buggy, Crocodile, Doflamingo, Enel, Rob Lucci, Kizaru, Smoker, Ace, Shanks, Whitebeard. The repeat must be at least 14 days after that character's last post, and use 6 NEW clues (different from the clues recorded in `answers.md` for that character). The main Straw Hats may also be used this way occasionally.
+   - Otherwise lean toward side characters fans actually remember (memorable villains and early-arc characters did best: Gin, Gedatsu, Kuro, Miss Goldenweek); keep the ultra-obscure deep cuts for the EXTREME slot and no more than about once every two days.
    - Make the two posts different difficulty levels: one "HARD MODE" and one "EXTREME MODE".
 2. **Write 6 clues per character,** ordered hardest to easiest.
    - Clue 1 is obscure trivia; clue 6 is a near-giveaway (an epithet, power or iconic moment). Make sure an earlier clue never gives away a later one.
@@ -50,14 +52,14 @@ for **11:50 AM** and **7:50 PM America/New_York** (10 minutes early, because Tik
    - **privacyOption:** PUBLIC_TO_EVERYONE
    - **photoCoverIndex:** 0
    - **autoAddMusic:** true. REQUIRED on every post, so TikTok attaches a trending sound to the carousel; posts without it publish silent. The owner wants sound on every post. (The Metricool API can't pick a specific song for TikTok; only this random-music option is available.)
-   - **media**, 8 items in this order: `.../slides/cover.jpg`, then slide_2 … slide_8 of that character
-   - **times:** 11:50 and 19:50 America/New_York that day (NOT 12:00/20:00; the 10-minute lead covers TikTok processing).
+   - **media**, 8 items in this order: `.../slides/covers/cover_N.jpg` (today's rotating cover, see Fixed pieces), then slide_2 … slide_8 of that character
+   - **times:** 09:50 and 17:50 America/New_York that day (owner change 2026-12-17; they appear at ~10:00 and ~18:00 after TikTok's ~10-minute processing). Never 11:50/19:50 any more.
      - If a slot is less than 10 minutes away or already past, skip it, and make only as many characters as there are open slots.
      - First call `getScheduledPosts` for that day; if a slot already has a TikTok post, don't add another.
    - **tiktokData.title (required by Metricool):** `Guess That Character: HARD MODE 💀` or `Guess That Character: EXTREME MODE 💀💀`. Never put the answer in the title.
    - **Caption: always a LONG description,** 1,000–1,800 characters (owner's standing request), no line breaks (the TikTok API strips them), ending with
      `#onepiece #guessthecharacter #animequiz #anime #animetiktok #onepiecefan`.
-     Fill the length with engagement copy, not answer hints: a vague teaser about the character type (never names, places, crews or devil fruits that give it away), how the clues get easier, a "no googling" challenge, a brag prompt using the rank ladder (clue 1 genius, 2 true fan, 3 solid, 4 not bad, 5 fair, 6 ok), a tag-a-friend line, and "Follow for a new Guess That Character quiz every day at 12 PM and 8 PM ET."
+     Fill the length with engagement copy, not answer hints: a vague teaser about the character type (never names, places, crews or devil fruits that give it away), how the clues get easier, a "no googling" challenge, a brag prompt using the rank ladder (clue 1 genius, 2 true fan, 3 solid, 4 not bad, 5 fair, 6 ok), a tag-a-friend line, and "Follow for a new Guess That Character quiz every day at 10 AM and 6 PM ET."
      It must still include the style of the earlier captions:
      - a mode label ("HARD MODE 💀" / "EXTREME MODE 💀💀")
      - a challenge hook
@@ -87,7 +89,7 @@ for **11:50 AM** and **7:50 PM America/New_York** (10 minutes early, because Tik
    - Append each theory to `theories/used_theories.txt` (`<hook question> (<id>) - #N - <date> <time> ET`).
    - If the video fails to render after one fix attempt, make a different theory for the slot instead; if nothing renders, leave the YouTube slot empty and report the error. Never post Devil Fruit Files or the old quiz Shorts to YouTube again.
 9. **Record:**
-   - Append both names to `used.txt` with the date and scheduled time.
+   - Append both names to `used.txt` with the date and scheduled time (mark planned fan-favorite repeats with "(repeat)").
    - Add the answers to `answers.md` (date, time, character, clues), so the owner can pin them.
    - (YouTube theories are recorded in `theories/used_theories.txt`, step 8b.)
    - Commit and push.
