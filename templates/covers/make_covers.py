@@ -75,7 +75,7 @@ def cover2():
             waves(1260, 40, .008, 1.2, '#2a1420') + ship(520, 1300, 1.7, '#040306', '#ffcf5a') +
             waves(1330, 55, .006, 2.4, 'url(#{p}sea)'.replace('{p}', p)) +
             ''.join(f'<ellipse cx="{r.uniform(0,W):.0f}" cy="{r.uniform(1330,1500):.0f}" rx="{r.uniform(30,90):.0f}" ry="8" fill="#e9d6dc" opacity="{r.uniform(.2,.5):.2f}"/>' for _ in range(30)))
-    return svg(p, ed, body, rain), dict(kick='GUESS THAT CHARACTER', big='ONLY REAL', big2='FANS', sub='get this one early', accent='#ff4d5e', grad=('#fff0f2', '#ff7a88', '#d3122d'), dark='#3a0410')
+    return svg(p, ed, body, rain), dict(kick='GUESS THAT CHARACTER', big='ONLY REAL', big2='FANS', sub='get this one early', banner='#b3132a', accent='#ff4d5e', grad=('#fff0f2', '#ff7a88', '#d3122d'), dark='#3a0410')
 
 # ---------------------------------------------------------------- 3: wanted posters on a wall (warm wood)
 def cover3():
@@ -102,11 +102,11 @@ def cover3():
         return g + '</g>'
     body = (f'<rect width="{W}" height="{H}" fill="#24140a"/>{planks}'
             f'<ellipse cx="540" cy="1150" rx="700" ry="700" fill="url(#{p}lamp)"/>'
-            + poster(170, 1500, .62, -9, True, '???') + poster(910, 1520, .6, 8, True, '???') +
-            poster(120, 880, .5, 6, True, '???') + poster(960, 860, .52, -7, True, '???') +
+            + poster(170, 1640, .6, -9, True, '???') + poster(910, 1660, .58, 8, True, '???') +
+            poster(110, 1130, .48, 6, True, '???') + poster(970, 1110, .5, -7, True, '???') +
             poster(540, 1180, 1.0, -2) +
             motes(70, 0, W, 700, 1800, '#ffdca0', 33))
-    return svg(p, ed, body), dict(kick='GUESS THAT CHARACTER', big='WHO IS', big2='THIS?', sub='6 clues. no googling.', accent='#ffcf7a', grad=('#fff7e0', '#ffd27a', '#e08a12'), dark='#3a1d04')
+    return svg(p, ed, body), dict(kick='GUESS THAT CHARACTER', big='WHO IS', big2='THIS?', sub='6 clues. no googling.', banner='#8a4a12', accent='#ffcf7a', grad=('#fff7e0', '#ffd27a', '#e08a12'), dark='#3a1d04')
 
 # ---------------------------------------------------------------- 4: treasure map (parchment + gold)
 def cover4():
@@ -134,7 +134,7 @@ def cover4():
             + f'<circle cx="860" cy="760" r="120" fill="#ffd45e" opacity=".35" filter="url(#{p}glow)"/>' + compass
             + ''.join(f'<path d="M{x} {y} q30 -14 60 0 t60 0" stroke="#4f6e62" stroke-width="4" fill="none" opacity=".55"/>' for x, y in [(560, 1360), (120, 1380), (640, 1700), (520, 880), (160, 880)])
             + f'<path d="M0 0 H{W} V{H} H0Z" fill="none" stroke="#4a3010" stroke-width="40" opacity=".6"/>')
-    return svg(p, ed, body), dict(kick='GUESS THAT CHARACTER', big='NAME THEM', big2='BY CLUE 3', sub='and you’re a legend', accent='#7a1d12', grad=('#fff3d0', '#ffc94a', '#c96a06'), dark='#3b1a02', shade='rgba(30,16,2,.78)')
+    return svg(p, ed, body), dict(kick='GUESS THAT CHARACTER', big='NAME THEM', big2='BY CLUE 3', sub='and you’re a legend', banner='#7a1d12', accent='#7a1d12', grad=('#fff3d0', '#ffc94a', '#c96a06'), dark='#3b1a02', shade='rgba(30,16,2,.78)')
 
 # ---------------------------------------------------------------- 5: moonlit night sea (purple / teal)
 def cover5():
@@ -142,17 +142,17 @@ def cover5():
     ed = f'''<linearGradient id="{p}sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#05031a"/><stop offset=".55" stop-color="#2a1458"/><stop offset="1" stop-color="#6b3a8c"/></linearGradient>
 <linearGradient id="{p}sea" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1e2a5a"/><stop offset="1" stop-color="#03040e"/></linearGradient>
 <radialGradient id="{p}moon" cx=".4" cy=".38" r=".7"><stop offset="0" stop-color="#fffbea"/><stop offset=".7" stop-color="#f1e3c0"/><stop offset="1" stop-color="#cdb98f"/></radialGradient>'''
-    craters = ''.join(f'<circle cx="{540+r.uniform(-150,150):.0f}" cy="{900+r.uniform(-150,150):.0f}" r="{r.uniform(12,34):.0f}" fill="#c9b588" opacity=".45"/>' for _ in range(12))
+    craters = ''.join(f'<circle cx="{540+r.uniform(-120,120):.0f}" cy="{1080+r.uniform(-120,120):.0f}" r="{r.uniform(12,34):.0f}" fill="#c9b588" opacity=".45"/>' for _ in range(12))
     path = ''.join(f'<rect x="{540 - w/2:.0f}" y="{y:.0f}" width="{w:.0f}" height="5" rx="2" fill="#fff2c9" opacity="{op:.2f}"/>' for y, w, op in [(1290 + i*18, r.uniform(120, 420) * (1 - i/30), r.uniform(.25, .8)) for i in range(26)])
     body = (f'<rect width="{W}" height="{H}" fill="url(#{p}sky)"/>{stars(220, 0, 1200, 5)}'
-            f'<circle cx="540" cy="900" r="420" fill="#d7b8ff" opacity=".28" filter="url(#{p}glow)"/>'
-            f'<circle cx="540" cy="900" r="230" fill="url(#{p}moon)"/>{craters}'
+            f'<circle cx="540" cy="1080" r="380" fill="#d7b8ff" opacity=".28" filter="url(#{p}glow)"/>'
+            f'<circle cx="540" cy="1080" r="190" fill="url(#{p}moon)"/>{craters}'
             f'<path d="M0 1280 Q 160 1180 300 1240 T 520 1280 L0 1290Z" fill="#07061a"/>'
             f'<path d="M640 1285 Q 820 1150 1080 1220 L1080 1290Z" fill="#07061a"/>'
             + waves(1275, 6, .02, 0, 'url(#{p}sea)'.replace('{p}', p)) + path
             + ship(780, 1360, .9, '#03030c', '#ffcf5a')
             + motes(60, 0, W, 1300, 1900, '#bfd4ff', 55, 2.4))
-    return svg(p, ed, body), dict(kick='GUESS THAT CHARACTER', big='99% OF FANS', big2='FAIL THIS', sub='are you the 1%?', accent='#b98cff', grad=('#f6f0ff', '#c9a6ff', '#7b3fe0'), dark='#1c0840')
+    return svg(p, ed, body), dict(kick='GUESS THAT CHARACTER', big='99% OF FANS', big2='FAIL THIS', sub='are you the 1%?', banner='#5a2ab0', accent='#b98cff', grad=('#f6f0ff', '#c9a6ff', '#7b3fe0'), dark='#1c0840')
 
 # ---------------------------------------------------------------- 6: treasure chest in a cave (gold / teal)
 def cover6():
@@ -175,37 +175,41 @@ def cover6():
             + f'<ellipse cx="540" cy="1260" rx="330" ry="220" fill="#ffc63a" opacity=".45" filter="url(#{p}glow)"/>'
             + f'<ellipse cx="540" cy="1600" rx="520" ry="110" fill="#2a2008"/>{coins}{chest}{pile}{sparkles}'
             + motes(80, 150, 930, 700, 1700, '#ffe6a0', 66))
-    return svg(p, ed, body), dict(kick='GUESS THAT CHARACTER', big='BET YOU', big2='CAN’T GET IT', sub='swipe if you’re brave', accent='#ffc63a', grad=('#fffbe6', '#ffd45e', '#e08a12'), dark='#3a2002')
+    return svg(p, ed, body), dict(kick='GUESS THAT CHARACTER', big='BET YOU', big2='CAN’T GET IT', sub='swipe if you’re brave', banner='#0f5a5a', accent='#ffc63a', grad=('#fffbe6', '#ffd45e', '#e08a12'), dark='#3a2002')
 
-CSS = '''*{box-sizing:border-box;margin:0;padding:0}body{background:#000;font-family:Inter,sans-serif}
+CSS = """*{box-sizing:border-box;margin:0;padding:0}body{background:#000;font-family:Inter,sans-serif}
 .slide{width:1080px;height:1920px;position:relative;overflow:hidden;color:#fff}
 .art{position:absolute;inset:0;width:1080px;height:1920px}
+.bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04)}
 .shade{position:absolute;inset:0}
-.lock{position:absolute;top:220px;left:0;right:0;text-align:center}
-.kicker{display:inline-flex;align-items:center;gap:20px;font-weight:800;font-size:30px;letter-spacing:9px;text-transform:uppercase}
-.kicker:before,.kicker:after{content:"";width:70px;height:3px}
-.op{font-weight:800;font-size:28px;letter-spacing:14px;opacity:.85;margin-bottom:18px}
-.t1{margin-top:26px;font-weight:900;font-size:136px;letter-spacing:-4px;line-height:.95;text-shadow:0 8px 30px rgba(0,0,0,.6)}
-.t2{font-weight:900;font-size:136px;letter-spacing:-4px;line-height:1.0;-webkit-background-clip:text;background-clip:text;color:transparent}
-.sub{margin-top:26px;font-weight:800;font-size:44px;letter-spacing:1px;text-shadow:0 4px 18px rgba(0,0,0,.7)}
-.swipe{position:absolute;left:0;right:0;top:1640px;text-align:center}
-.swipe span{display:inline-block;font-weight:800;font-size:32px;letter-spacing:6px;padding:18px 38px;border-radius:999px;background:rgba(0,0,0,.35);border:2px solid rgba(255,255,255,.45)}'''
+/* Title block lives in TikTok's visible zone (below the top bar, above the caption): y ~400-1000 */
+.lock{position:absolute;top:400px;left:0;right:0;text-align:center}
+.brand{font-weight:900;font-size:168px;letter-spacing:2px;line-height:1;-webkit-background-clip:text;background-clip:text;color:transparent;
+  background-image:linear-gradient(180deg,#fff7d6 0%,#ffd45e 45%,#f29a1c 100%);filter:drop-shadow(0 7px 0 #3a1a02) drop-shadow(0 18px 34px rgba(0,0,0,.7))}
+.gtc{display:inline-block;margin-top:22px;font-weight:900;font-size:62px;letter-spacing:-1px;line-height:1;padding:18px 32px 20px;border-radius:22px;
+  color:#fff;border:5px solid #ffd45e;box-shadow:0 14px 34px rgba(0,0,0,.55);transform:rotate(-2deg)}
+.hook{margin-top:40px;font-weight:900;font-size:66px;letter-spacing:-1px;line-height:1.05;text-shadow:0 5px 0 rgba(0,0,0,.6),0 10px 30px rgba(0,0,0,.7)}
+.sub{margin-top:14px;font-weight:800;font-size:42px;text-shadow:0 4px 18px rgba(0,0,0,.8)}
+.swipe{position:absolute;left:0;right:0;top:1430px;text-align:center}
+.swipe span{display:inline-block;font-weight:900;font-size:40px;letter-spacing:6px;padding:20px 46px;border-radius:999px;background:rgba(0,0,0,.45);border:3px solid rgba(255,255,255,.6)}"""
 
 def section(art, o):
-    g0, g1, g2 = o['grad']; shade = o.get('shade', 'rgba(4,4,10,.8)')
-    return f'''<section class="slide">{art}
-<div class="shade" style="background:linear-gradient(180deg,{shade} 0%,rgba(0,0,0,.35) 30%,rgba(0,0,0,0) 44%)"></div>
-<div class="lock"><div class="op" style="color:{g1}">— ONE PIECE —</div>
-<div class="kicker" style="color:#fff">{o['kick']}</div>
-<div class="t1">{o['big']}</div>
-<div class="t2" style="background-image:linear-gradient(180deg,{g0} 0%,{g1} 45%,{g2} 100%);filter:drop-shadow(0 6px 0 {o['dark']}) drop-shadow(0 16px 30px rgba(0,0,0,.6))">{o['big2']}</div>
+    shade = o.get('shade', 'rgba(4,4,10,.62)')
+    return f"""<section class="slide">{art}
+<div class="shade" style="background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,{shade} 22%,{shade} 50%,rgba(0,0,0,0) 62%)"></div>
+<div class="lock"><div class="brand">ONE PIECE</div>
+<div class="gtc" style="background:{o['banner']}">GUESS THAT CHARACTER</div>
+<div class="hook">{o['big']} <span style="color:{o['grad'][1]}">{o['big2']}</span></div>
 <div class="sub">{o['sub']}</div></div>
-<div class="swipe"><span>SWIPE →</span></div></section>'''
+<div class="swipe"><span>SWIPE →</span></div></section>"""
+
+def cover1():  # the owner's original sunset photo, with the new title block
+    return '<img class="bgimg" src="../cover.jpg" style="transform:translateY(100px) scale(1.2)">', dict(big='CAN YOU', big2='GUESS IT?', sub='6 clues. hardest first.', grad=('#fff', '#ffd45e', '#f29a1c'), banner='#b3261e', shade='rgba(10,6,20,.55)')
 
 if __name__ == '__main__':
     out = sys.argv[1]
     html = f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>'
-    for f in (cover2, cover3, cover4, cover5, cover6):
+    for f in (cover1, cover2, cover3, cover4, cover5, cover6):
         art, o = f(); html += section(art, o)
     open(out, 'w').write(html + '</body></html>')
     print('wrote', out)
